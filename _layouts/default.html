@@ -5,19 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ page.title | escape }}</title>
   <link rel="stylesheet" href="/assets/css/custom.css">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
 </head>
 <body>
-  <header>
-    <h1>{{ site.title }}</h1>
-    <img src="{{ site.logo }}" alt="Site Logo">
-  </header>
-  
-  <main>
-    {{ content }}
-  </main>
-  
+
+  <div class="main-container">
+    <!-- Left: Profile Image + Name -->
+    <figure class="profile-figure">
+      <h1>Takdanai Kreangphet</h1>
+      <img src="/img/takdanai2.jpg" alt="Profile Photo" class="profile-img">
+      <figcaption class="profile-caption">
+        Tel: +6697-094-8227<br>
+        Email: takdanai.kng@gmail.com
+      </figcaption>
+    </figure>
+
+    <!-- Right: Main Content -->
+    <main class="content">
+      {{ content }}
+    </main>
+  </div>
+
   <footer>
-    <p>&copy; {{ site.time | date: '%Y' }} {{ site.title }}</p>
+    <p>&copy; {{ site.time | date: '%Y' }}
+      The website content is licensed 
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY NC SA 4.0</a>.</p>
   </footer>
 </body>
 </html>
