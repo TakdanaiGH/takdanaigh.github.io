@@ -8,7 +8,7 @@ title: Takdanai Kreangphet - CV
 <nav class="navbar">
   <ul>
     <li><a href="#home">Home</a></li>
-    <li><a href="#cv">CV</a></li>
+    <li><a href="https://drive.google.com/file/d/1DDf1vvbJS0LxisXGRz94mcA4Yjauf8e8/view?usp=sharing">CV</a></li>
     <li><a href="#research">Research</a></li>
 
     <!-- Icons: no slashes before these -->
